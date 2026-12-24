@@ -2,4 +2,3 @@ packages:
   - "."
   - "sdk"
   - "engine"
-  - "playground"
